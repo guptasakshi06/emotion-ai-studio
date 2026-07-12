@@ -1,0 +1,24 @@
+{
+  "selected_model": "svm_rbf",
+  "metrics": {
+    "accuracy": 0.4527777777777778,
+    "balanced_accuracy": 0.43229166666666674,
+    "macro_f1": 0.43642810228344636,
+    "weighted_f1": 0.45471249829153193,
+    "log_loss": 1.6483318858127773
+  },
+  "classes": [
+    "angry",
+    "calm",
+    "disgust",
+    "fearful",
+    "happy",
+    "neutral",
+    "sad",
+    "surprised"
+  ],
+  "records": 1440,
+  "actors": 24,
+  "evaluation_protocol": "actor-grouped 25% holdout",
+  "note": "Measured by the project owner on 2026-07-13."
+}
