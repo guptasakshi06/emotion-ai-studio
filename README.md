@@ -1,9 +1,17 @@
 # EmotionAI Studio — Speech Emotion Analytics
 
 [![Python](https://img.shields.io/badge/Python-3.10--3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Live App](https://img.shields.io/badge/Live%20App-Open%20EmotionAI-FF4B4B?logo=streamlit&logoColor=white)](https://emotion-ai-studio.streamlit.app/)
 [![Tests](https://github.com/guptasakshi06/emotion-ai-studio/actions/workflows/tests.yml/badge.svg)](https://github.com/guptasakshi06/emotion-ai-studio/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](LICENSE)
+
+## 🚀 Live Application
+
+### [Open EmotionAI Studio →](https://emotion-ai-studio.streamlit.app/)
+
+Record your voice or upload a speech sample to view the predicted emotion, model confidence, acoustic profile, waveform, mel spectrogram, and emotion timeline.
+
+> **Live now:** [emotion-ai-studio.streamlit.app](https://emotion-ai-studio.streamlit.app/)
 
 An end-to-end Data Science and AI project that listens to speech and predicts its emotional expression. It includes a reproducible training pipeline, actor-independent model evaluation, microphone and file input, confidence scores, acoustic analytics, emotion-over-time visualization, batch inference, and a deployable Streamlit application.
 
